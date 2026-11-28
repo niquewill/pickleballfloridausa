@@ -1,7 +1,25 @@
 {
-  "updated": "2026-11-27T19:29:35.353Z",
+  "updated": "2026-11-28T18:15:34.925Z",
   "sections": {
     "florida": [
+      {
+        "title": "Greek-American Couple’s Agape Pickleball Project Brings Free Clinics to Athens",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WWWVPaUhvUGNPUThISlJZVHRBSFRpWGhIVWpEMDFuRTB0aTh6bThhTVB3S3Zia1dBUEhNSUdBdnZHbkQ0TFhCbk8yeUNCMEVvdGNtVnB0R0d6TFhtX0s1akxPTDNXdWRVNlU5TEJVMXg?oc=5",
+        "source": "Greek City Times",
+        "date": "2026-11-28T06:52:27.000Z"
+      },
+      {
+        "title": "Cailyn Campbell finds voice in pro pickleball",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0I5cnFzYk1yalp6WWtaNGNaRG5kRElUbDk5aGx0S01XbXJjVFRYUTRmOVJuZ3QxR253MlA2cF9jeDJOSjRIeVA2MTN2cXlhejkyLXdrWW1WWjZ2NXNSTjkxa3FwOTBmRW9kbUpsTzdDMjEwcmV4UXdMbENlbkQ2TERmNElCLUEyclRacF9PTU16V3lHWmdnUA?oc=5",
+        "source": "Miami’s Community News",
+        "date": "2026-11-28T04:28:14.000Z"
+      },
+      {
+        "title": "Largest indoor pickleball court in Florida coming to Boca Raton",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TYk91dXJTek9KblhWRDduM3BHdWY3QThQM1FPSmhHOXh4MmJPd29jSWREbjFHQUxCSXd2cWtoLWdWaF9ic3VTcTdXU0xtcDctR3B4bEJGVjRnZGJOaTI4cQ?oc=5",
+        "source": "Panama City News Herald",
+        "date": "2026-11-27T11:24:31.000Z"
+      },
       {
         "title": "Padel vs pickleball, SNAP benefits, Christmas lights",
         "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYVc5SlB6NnlGdDJRNUNHZFcybkM0bXVNS3VhTEljNmlRdmJ5akVEZlVDNmJ5bGNjQ0JEUHpVd19nc1kzNHJJU3p0Sy1xYmkxNGpOOWNJMkdpcGZqQ2hla21GUGpsX1dQR2VycUR6c2EtRmcwZ0dJQlJnelN4SHA3MWxDcTd1N1ZaT0oyZWtlaHRubks3VXRMbjFURUpkcjBJWU9VaDhFeHVfb2tlUmtLb3dNNDlHam1wazl2RDJSNlV1Q0V2ckYxMlB3a3RlQnM?oc=5",
@@ -13,12 +31,6 @@
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTy1xWThUNWFNczg4YUZxSlc2VWRaeVZxOEFRbUV3VWhRa2R3QkZkVlRFRFdpTGRSWFB4T19VWkhVV1d0aUlQUXpYS1BJS1RZYlpKZmNRUVkwZFhFUWxXVWtNX2k3ZU5iaUExdjhIejc1RUNfX2FYUzUzaENqYjBTQWxmYkdTTWJJMUJIdHl6clhaSnNkZzlkaEFFNkdoWlhtR3BZMWRyUEVWMFA3TmxJM29xQk1rR0FCOENSSk44RVlkaUFKQ19OX3lzT2g?oc=5",
         "source": "Naples Daily News",
         "date": "2026-11-27T10:08:00.000Z"
-      },
-      {
-        "title": "Pickleball courts near completion at Donaldson Park",
-        "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNYUwtOFhXTVRuQklJUjhtZUNCSTlDcGlHbHZRdkZUYUFVTVpBdlRLODVobVdBVzg3NUZVaWg1X0JKSWUtdUFQSE9zZjlOMVloRllDWEwteGNWTjByTzY3LWVyUmpJeHNOLS1pV3c0WHdtSjhqektrQWRfejltNWFTa0FaQWRvblFxaHVlV1cxM3B5c0NNRGNZV2xXNHU2S0tpWVB5VG91MVhBMEItX24xRkE3dF9hc1BacEd4WGNsSVZWWmJvc2hKV1VWSl90Y2dZQ2d5YUdzQTdDdHVkaXNRY21YeWdFQW1LN2g3X3BB?oc=5",
-        "source": "Mid Florida Newspapers",
-        "date": "2026-11-26T08:00:00.000Z"
       },
       {
         "title": "Move over, pickleball – Padel elbows into Southwest Florida club scene",
@@ -37,21 +49,15 @@
         "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUnhDRzFXQVY3QmpQSlhFeWdib0lBbWRWYW1UczV4OV8zc2xXRXY1ZUNJMDFfZWdfMEFnVEF5V0NCWUctTXhQT2hhdGZFTEF2UkR6VnZsN0gxT0I3ajJSNEszQ1h5Y2YtMW0xU0VqdnRJRjB5WkhsNDhhMVp2QllrQlZwZVNOSzJ0TnFQdl9wUzdYQ2twSTNJZlJYNWk2V0hCeTBCS2tySktoclB2X3c3MUE0NTVHRk56S1ZwS0Z1MG5UU0pZU0tpMUpMMDU?oc=5",
         "source": "Sun Sentinel",
         "date": "2026-11-25T17:01:25.000Z"
-      },
-      {
-        "title": "New independent living community near Brownwood to include pickleball court",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMzNxZlM5anRuZWduUUphQ2N6WHQ1SUU4OXRRSUZkbFpXUmpmUkZHaHh4TGt5LWJwMTRqLWx6ZE9JYmhUY2Q2d1VpTmt1YkRjbG1SNkdzVWNjVVNyUVY5emVoY1FpbmpramFVNjFpWnBJQVJRMVR4Q3VIdFZaX1B0bUp5dHZMdHV3SFRaT3dfNlVETjVTa3hEVG81QjRRSmFpY1JSelIzTVc3QWJGaFJrQVppS21Lc0Ra?oc=5",
-        "source": "Villages-News.com",
-        "date": "2026-11-24T23:00:51.000Z"
-      },
-      {
-        "title": "Boca Raton’s New Spinwave Pickleball Lets You Try Paddles Before You Buy",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTjZwTE1fQkJhYUtIa3d5OG1ad0l1SlZ2WW1lbXFRR0ZEVGZZaEZOQUZGMEo4Qkd1cHVsZnlJZU1Ga3ktSlFqQ1NBRm1wZVYteWJJcWk3cUpFMDgxVDhQV0dOY0p4Ty1GMTB2cFJUcm96N1pJRms3UWFKd0RIRVJWVDhkMDY4b1dPOHk3Z1gyOWg2djhiX3BCMGFaT05oYS1KenNjaHdvS1hwRlBQalpoazhsbWNZZ2Z2dFNsZFVBcw?oc=5",
-        "source": "TAPinto",
-        "date": "2026-11-24T19:31:12.000Z"
       }
     ],
     "tournaments": [
+      {
+        "title": "Why Kiora Kunimoto will be the next great star in women’s pickleball | PPA Tour Daytona Beach highlights",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZUlhQjZLbWk0WkxsZzJuUmVfU0ZLdU5LSFFzT2RkaGJoY2FLc0k1QXBNZERreFRiX2owTy1tQ1ZuZTdKTUlNbEZMN3lNRWdIME5VbHBHM0dmVTg5bVd6VnFWSzIza0pnNGNDcFphbWZqb0Rfc2x6NEp6cUV1ZVhGU2JQV0gtU1pIMFFrb2pwTFVTOTZRWG5GS0xPWlgyS20z?oc=5",
+        "source": "The Kitchen Pickleball",
+        "date": "2026-11-27T21:51:15.000Z"
+      },
       {
         "title": "Pickleball's Growing Popularity On Show: World Championships Draw Record 70,000 Fans",
         "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcnh3cXowekwtVk9wU2JNUnppS3diS2g4dE9kTGhDdS16STJ4U3l5WmxFM0dIb2NBNGJxYVFPcG94VlBJMXdSVTg2N3hkeEpfamdFRkx6RC1sTmhfM2QxZl84SU1GLWxmandfVmZKUzZIakRMT0hscVZ6MVAzOWxGaHF4OEI4d2RoSUxxRmxsRnpndHh1VmhyMHg2bkpCaFZrVTdTa2FWVjJLbmNCTk0zOWxoWkNjZThwWHVMTXQtREphSUNyU18zczFuUWlsZ1M1NGg2TERSU1o5Z0t6MjBSR3RjNHTSAeQBQVVfeXFMTXJ4d3F6MHpMLVZPcFNiTVJ6aUt3YktoOHRPZExoQ3UtekkyeFN5eVpsRTNHSG9jQTRicWFRT3BveFZQSTF3UlU4Njd4ZHhKX2pnRUZMekQtbE5oXzNkMWZfOElNRi1sZmp3X1ZmSlM2SGpETE9IbHFWejFQMzlsRmhxeDhCOHdkaElMcUZsbEZ6Z3R4dVZocjB4Nm5KQmhWa1U3U2thVlYyS25jQk5NMzlsaFpDY2U4cFh1TE10LURKYUlDclNfM3MxblFpbGdTNTRoNkxEUlNaOWdLejIwUkd0YzR0?oc=5",
@@ -71,25 +77,25 @@
         "date": "2026-11-24T20:23:19.000Z"
       },
       {
-        "title": "Should Pickleball Be an Indoor Sport? Rain at Daytona Beach Open Sparks Debate",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWpteWs3Qk9BR1NWVmJzS25rd3gyRzBQLU1MVWRfZXNtSC1uRExIbktrdDlWR1I5dEV0QlhweDgyWDJzWktpRU85LXpMTUItdW1sTWg2TGRiOGJza0xNdFJRajk3bnNWMElDMGxPbklkMzB1WHZTQXQ5UndUOGpPU1pqRTZtZjJDVmkzTWJTdGJvYU8zeDF0REZ3cmZ0N0Y5czMzbFdRajk1ZmRnZkM4MVZES1V2cWhpRkEtcFlaRmpYSDVabktVeXRPYXRWanR5UWpGY09IQkl0UdIB3wFBVV95cUxNclRVa3ZkTUM3NVhJT1BySlFKVFo0TGhsMVpUOFdhRUIyRFU2U3hnWnhBeUJIdUM5bjR0QTBZMmJlcF9CdTRMNUs5VkNxQ040dlpQTmdQY1IzZ2d0cTBJd2VuT2FMYzJsSThYbFExYkF4UEQtWnRuMkVHbXlGRlNNY09oVnNvZXJLd0dsd2pXeXBrekhhaTZoeDdwODU1aklGR1B4ajRDcjVRM3hERU5nWEx6N293RlhUZm5MVWQzRl9rMDlqN2QweGRnZHNTTURPSF9IcU9LQlZ6aVh1bVhF?oc=5",
-        "source": "Times Now",
-        "date": "2026-11-24T07:35:08.000Z"
-      },
-      {
-        "title": "Southern Indiana-based company launches brand aimed at combining pickleball, life's needs",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbENoQjNVVVIzdWxvTE5PcnRkZUNTMUJ2MlNSaVpfU3RKdnQ1Uy04bHBKd3ZtbFhxU3RCU25obDJtZTRObTU0WTBkVTV5ZU1wNFBmNHVDUU9KRzIwZkJaMi1laEtVRXpnVzdFUlk2VGV0N2E1b3hHYzFIbG5uVWNFeXY3bnlWZ2xZVE9CVUlrU3RfQnQySzFSWHhjT0tneWFVVlVFVkZuMERqLTBiYlFXbmpoNTJucjlVSy15MEV2MmFza011NU04UFNjVTRIMlVQazFoQndySzRwU2s?oc=5",
-        "source": "WHAS11",
-        "date": "2026-11-23T23:06:00.000Z"
-      },
-      {
         "title": "PPA Tour 2026 Daytona Beach Open recap: Everyone was FIRED UP + 3 things we’ve NEVER seen in pro pickleball",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUzBBN1BMNEF4aGpieVloRTJaNlRETlU1S2N4Z1NNZTRpdDlrTUpmWWN1LURacFZRX3JwNG5MZlRheUZmcl8xTUQ3VmhXZFUzN282NXVkMVBZY0JfT01sa1JMN0RGbjRCNm1ZaFdmcTJJdEJVdjV0QTEteHFDUVhlSzgzWVdBazM2RGcyaEJ1Y2J1bkU0aXJ2NWxZZ0ZjSVlBdDZySUwtRQ?oc=5",
         "source": "The Kitchen Pickleball",
         "date": "2026-11-23T18:02:15.000Z"
+      },
+      {
+        "title": "The silent Pickleball revolution in the U.S.: Growth of 478%",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT2tJLXZqWlBib05KcDV5UUZqZWtrZ2pTVTBtVTQ1VFk5UThIcU1YZTViTno4V3VteGRaYnJkWHY1TmNIT1dIOEJTUTBGb0NmNWVMVzdPTHhvLXZWdWtWNXZIYTV2WVJ4a28wRzZqeDl2Skswb2FIU0Nvc3JWYnVOQUJ3NGhNVXdiMWI3eERIQmk?oc=5",
+        "source": "voz.us",
+        "date": "2026-11-21T10:20:45.000Z"
       }
     ],
     "world": [
+      {
+        "title": "Where to buy JOOLA pickleball paddles in Singapore",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA1TmNfTVM3MktNUGRDMVl1alpuU2JhZ1dyUnV3eGpuQzlCTHB6ZVVLOUd3WDJCb0UzUDVvMDJIaEwzMXNCdWZFWHNQTXczWHZkSXJzU3JNa2h0VTVXeExiSnpKSl9vTDBzbFRfR3g3TXVDUFl6OXZzeA?oc=5",
+        "source": "ThePickleBase",
+        "date": "2026-11-28T14:14:59.000Z"
+      },
       {
         "title": "New China trip carries forward pickleball friendships",
         "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aN2ZnZ1d4RDFtYjB1S1dNREFtSm9LeFYxRzE4ZVZPRDktdjdnV3FIQTZHTFVPc1RUZHhNSWV1b251OF8zeHNFQ1hWVWNiakJQblg4bUpVX1I4QlEzbGNvS2RlTUNSSnlLRDVmNHFDdmxGdVdPSWZEdTVfRlJUUQ?oc=5",
@@ -97,10 +103,10 @@
         "date": "2026-11-27T02:03:16.000Z"
       },
       {
-        "title": "IPA Juniors National Pickleball Tournament: Five Indian Players To Get Direct Entry To US Open 2027",
-        "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRVNTYXY4NjRXdzJwNy1SUUhteHRuSXBuRVdZa05ReUhvZzhlYjVGVmpPY3hzSEdLaUN5UzZUcFdjdFB1ZTB4WkNJenpueEs5ZmN4YkFmUk8xS29Gc1ZOajAxMWIxVGJSYlJ4ZzczUEltLXVtSWxfRmlPNXFsdy12bVNqMHVLUDdCbENqaDA4X1ZOczVJdUZ5U0RXLWVxUEFRSWRRWURhRm0zTGhjZ180Zk45b0tQc2NQazE4MjV5QXVxZEZCYlRHMFBRZ1ZfbmdYREROV0NyM0RKUU5kSHpYRnhpM290OWd1aDZwSFpZby1ldHpVYlHSAfsBQVVfeXFMTTg2M05tbHZWb25CV0o2RllUYWY2UlNKOGpZWVZTcGZmSlBiclBPeVRSMlYxVkl5OXY3RHpKVkRiOGNYdkJQYnBlYVFObnBYYmJEcUc1OUZwb0ZSVDlnV3ZRcmdqYkpfRmlnbEluV05KT0dQQkRlMWtjY3QxX2FQSHVab21iUUFGemtESEM1bVZOczRqZDltaDVTM0JhdnJDS05uRFVJM1hCeXVKeExJNGFxMmZvMWd2MWp2ZjJKTjdDSUhmS1VZSUlUcHJad0VJb1VFSFpBWjhYRDktSHgzX3U0UkxaWGh1cDVSWHdNbURMOEtHcHczOUl2OWM?oc=5",
-        "source": "Times Now",
-        "date": "2026-11-26T09:21:00.000Z"
+        "title": "A pickleball to the eye, three months later: permanent glaucoma",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaHNwUXJlVmo2TmVqdmVsbUxtRWJLbnNsNW00NkVmbTlqNkxMNnFxdm1vYzI4dDlsNEI0SDNxdjl5WWtYWFNtN0Y1UDFZZGlvNU9vNGJrZ2VDbmtmTmo4Z09ncXg1MEhkOTUyNmpfVFRBYUhxc0h2bFZ4ejd1dWRfd3M2c0lwUDluTjg0Z0ltWXhBQUpR?oc=5",
+        "source": "Lente Desportiva",
+        "date": "2026-11-26T15:00:00.000Z"
       },
       {
         "title": "US-China pickleball diplomacy: 39 Maryland students to visit China",
@@ -110,7 +116,7 @@
       },
       {
         "title": "SM Active brings the world's top pickleball players closer to Filipinos",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRTRybHpJNFBOV09BM3hFTUtOMkljdThacG5GUHAwNlBoMVBNWnJvMFpBTzNVanM1QkUzTFhjajFQb04tUjJacmQ0dW5LclRadXVOZHlDSVd4aGxaU0VuV05CdnQ3OTJ1TFJodkpjRWM4OHRLY1JHMGtwbDBJNUFwUTlFbG5GR0xidGxaaHVDRjYwMy0wTnhSY0JUYmpLczdISmd4SGVZTEJ2NndGZXNjdTVqaEN0b2hHWHluR1czcUZfcUlOc1Fz0gHHAUFVX3lxTE1FNHJsekk0UE5XT0EzeEVNS04ySWN1OFpwbkZQcDA2UGgxUE1acm8wWkFPM1VqczVCRTNMWGNqMVBvTi1SMlpyZDR1bktyVFp1dU5keUNJV3hobFpTRW5XTkJ2dDc5MnVMUmh2SmNFYzg4dEtjUkcwa3BsMEk1QXBROUVsbkZHTGJ0bFpodUNGNjAzLTBOeFJjQlRiaktzN0hKZ3hIZVlMQnY2d0Zlc2N1NWpoQ3RvaEdYeW5HVzNxRl9xSU5zUXM?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdDBEYlJVS3U1RkRQZEM0RkcyMFhtNmdrM0o1WTRPNy1peG9fYTM4a2ItbC1mVU82eDlLSTFNWnpIajRIbmMzanU0bzA4aEFUY0w1dGJVTHdJNHY5V1dFU3RXam5PNi1yeHJ3UGlBT09lZmhVZnl0c0lDbkI0bWttRHhCUG9WeUY0b0MyLWRyMmRTSWxLV3FVZkVjbXpaQXJTX3Y4QXpnRlVTN0NoSE8yVEhNTU1KaDQ0ZUYySUdsT0Zzd9IBxwFBVV95cUxNRTRybHpJNFBOV09BM3hFTUtOMkljdThacG5GUHAwNlBoMVBNWnJvMFpBTzNVanM1QkUzTFhjajFQb04tUjJacmQ0dW5LclRadXVOZHlDSVd4aGxaU0VuV05CdnQ3OTJ1TFJodkpjRWM4OHRLY1JHMGtwbDBJNUFwUTlFbG5GR0xidGxaaHVDRjYwMy0wTnhSY0JUYmpLczdISmd4SGVZTEJ2NndGZXNjdTVqaEN0b2hHWHluR1czcUZfcUlOc1Fz?oc=5",
         "source": "The Manila Times",
         "date": "2026-11-25T15:41:00.000Z"
       },
@@ -121,22 +127,16 @@
         "date": "2026-11-24T22:26:35.000Z"
       },
       {
+        "title": "Burlington Pickleball Facility Undergoes Ownership Change",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRG5aTGNZYVhoMmJINmJ0VWVlSXJydGo0bTJDNnFqVWVOelk1Ykw0TU1Fcmk2YzU2Q1VUNlhuVEIySmRNQWNlcXVTem1Pb0h2TjcyaHp3Q1pQTW5wRmlOODNNTVh0WmM4WjdOSzV4ci1YY0ZaeFJ6MmtDMWUzODRrSU5FaWIxenNWTDFiU2Y2eVVsZzlHQ09JNHhDVmRtTS0tblHSAbMBQVVfeXFMTTNkTDE0TDQxbXRlcG8zelAxdjRXSkt4QjczZ0s0R1BPZ0lFUHE1dlh4V0hOMHVzekFWTFEybkk4R043aTZldmZqNnYtUktVdjJtbzl0TEIzT2ZPbk01c2FIT3FJM1NPb1ltRUo3bngtLWNoN1Q2eC03bkh2eEdkQklLa013cWplTjE3UHBHV3FhREpvdkNlNUppRVVZU1RkaVhnWUxHc29od3dTOFpqWDVDVHc?oc=5",
+        "source": "Patch",
+        "date": "2026-11-24T17:47:52.000Z"
+      },
+      {
         "title": "3 Pickleball Drills That Take You From 3.5 to 5.0",
         "link": "https://www.thedinkpickleball.com/3-pickleball-drill-ideas-to-go-from-3-5-to-5-0/",
         "source": "The Dink",
         "date": "2026-11-24T15:36:53.000Z"
-      },
-      {
-        "title": "Best Dressed Pros at Proton Daytona Beach Open",
-        "link": "https://www.thedinkpickleball.com/best-dressed-pros-at-proton-daytona-beach-open/",
-        "source": "The Dink",
-        "date": "2026-11-23T21:56:23.000Z"
-      },
-      {
-        "title": "5 Ways to Make Your Opponents Miss More in Pickleball",
-        "link": "https://www.thedinkpickleball.com/how-to-make-opponents-miss-more-in-pickleball/",
-        "source": "The Dink",
-        "date": "2026-11-23T21:41:46.000Z"
       }
     ],
     "travel": [
@@ -145,12 +145,6 @@
         "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQamJoTTh5WEs3a1VocS1tRHlNbW1MYThjbEU3SFB2bXlOTkRvUEVrQWxQRnhfcFJTenJVOVN2a2R5X3BQQUttTFhOdl9USTZ0ZHZwY0x2TDhRYjh4ai1DTW43NUNqVzdIWlRsUXVrcTJyeXhZSFZrNGpRMlVSckVxdmRFQ2FOc2xOVi1zWVVDVElkOFMzbWVrclpOZFlSYTdpbk5xanNBUTlfSWl3QW9vSkFBZzR0cElEMVZuWGhqdzEzdmRESzJv?oc=5",
         "source": "Luxury Travel Advisor",
         "date": "2026-11-24T15:00:00.000Z"
-      },
-      {
-        "title": "This luxury cruise ship has added a pickleball court, golf range and pool cabanas",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWDYwMWdfREJIcDFBdW5DNHZxTDk2N0RhNmczeTV6UUpxWG9zMVF3TG5HeDFkalVzRnMzanMyaUNzckVYMEJzRVNnZ0NGNmFWdVJfVFM3dnc5d01sdnRQYUtuSmJWbEt4N3VjazVWUkxScEp0S3VCUTdWS2hrNTRhZG05S19fV01sLVdaS09zRHVfV1NuWUpETQ?oc=5",
-        "source": "The Independent",
-        "date": "2026-11-24T13:05:00.000Z"
       },
       {
         "title": "Silver Dawn Returns Nov. 25 With Riviera and Pickleball",
@@ -165,16 +159,22 @@
         "date": "2026-11-20T07:31:00.000Z"
       },
       {
-        "title": "Sandals South Coast Reopens in Jamaica With Roaming Peacocks and a Dozen Pickleball Courts",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFZOS0Z5dVRVWXpLYzk4M3c3LXh3dF9SZXdiWk5xVTJibXItTVQ0cXZ5Z2hlMFB2amFJQjFDaS1VMloyS0RFZ3Jva05sWFlTUWZvN3lNZ0VoeVhPaUVGZWpIY1U2dm5LODhkdUg3Qkp0bjV3eU5PZXRLMDJfUWRMQWUyWG5JSnRjcS1iNkdUVGpEd3Q3VGc?oc=5",
-        "source": "Yahoo",
-        "date": "2026-11-18T18:00:00.000Z"
+        "title": "Davide Vendrame — Pro Pickleball Player, Ranking & Stats",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10b1doY2ZEeW1kcmZCMmh4b1ctOUs3YmY5Q3NvQ0p4Umk2WEhMWWVXUUozQ3EwMk5EN0owVFdGajBLeExtM2hVMUpCRmprNzJzMGR3YXpCcEYzODBIMUE?oc=5",
+        "source": "PPA Tour",
+        "date": "2026-10-30T12:16:11.000Z"
       },
       {
-        "title": "2026 holiday pickleball gift guide: Top picks for gear",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS2QyRUNKQl9FRXlDc3djSGYtTV9meWk5dUl3SUhFOVIwQTYzbkNmN21MMUhiSm5HcUpQUFpsUkRYT3R5NlJscDU2R3ZoeU1QVkFXTE1mTWtqTjZ0aVEzT3VzRENzRTdtYXloUDc0QnYzYXlPZUszZ2pLYnJTQWFtMW5pbEFTOER5Z0VMQlo3ZTdnWWNucTVaR0IxQVQ3VHMtQmhjREJCc3I2QQ?oc=5",
+        "title": "18-year old Floridian to meet Spaniard in men’s final at Pickleball Virginia Beach",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb1B6OWx4SW5xTHNDSDlMTkhvcTR4NzZodkdtVXpQZ0IyUnNLVlBUS3NxR1kxZXhPVlJTX3IyZC03dS1zaG16Wm5PUHEwcXVlLXRXVDV5XzRqZnFFaVNoRzA4bTV4NEVTajBycWpKenVVLWY1VUxWdXR4bEQ1LVBLcU8yQXpZcGhaOExnMDlYbGpFX2R4V0lzR3ZCVWhMZmw4dDdLVllGcGFTZWdiX1ZZaFg5S2FacVZXSVhnUUFR?oc=5",
+        "source": "The Virginian-Pilot",
+        "date": "2026-10-18T07:00:00.000Z"
+      },
+      {
+        "title": "NOX bringing 2 decades of experience with foam materials to pickleball industry",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNanFzVmNXeGp2XzdiT2tfaU9SSXN1MXFaTGtoZFlnWkVibGQycDk2c0EydlYtVjhWbUJFX1pfVmhjc1dXR1R3T1V0R2hqcm1KRmR5aVAwRllCazVxZjVzdURZUUh1clBoX3VYdHkyUlNEb2NPOU4zQy1mNUZqWFZzN292QnM0cVBscEZ0YmxxUGRNTHZRNkxNMjdlSDBFWno3?oc=5",
         "source": "The Kitchen Pickleball",
-        "date": "2026-11-17T08:00:00.000Z"
+        "date": "2026-10-08T07:00:00.000Z"
       }
     ]
   }
